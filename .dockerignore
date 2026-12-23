@@ -1,0 +1,9 @@
+# Only the files the Dockerfile copies are needed; keep secrets, data and local envs out.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!*.ipynb
+!run_xgb_baseline.py
+!prepare_tabformer_balanced.py
+!docker/entrypoint.sh
