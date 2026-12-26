@@ -13,6 +13,7 @@ dependencies = [
     "jupyterlab>=4.7.0",
     "kumo-engine>=1.2.1",
     "structured-data-models>=0.4.0",
+    "structured-data-models-client>=2.0.0",
     "xgboost>=3.4.1",
 ]
 

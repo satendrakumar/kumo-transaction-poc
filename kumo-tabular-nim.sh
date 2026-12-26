@@ -1,0 +1,1 @@
+docker run -d --name kumo-tabular --gpus all   --shm-size=16GB --restart unless-stopped  -p 8000:8000 nvcr.io/nim/nvidia/kumo-tabular:1.0.0

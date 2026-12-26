@@ -1654,6 +1654,7 @@ dependencies = [
     { name = "jupyterlab" },
     { name = "kumo-engine" },
     { name = "structured-data-models" },
+    { name = "structured-data-models-client" },
     { name = "xgboost" },
 ]
 
@@ -1664,6 +1665,7 @@ requires-dist = [
     { name = "jupyterlab", specifier = ">=4.7.0" },
     { name = "kumo-engine", specifier = ">=1.2.1" },
     { name = "structured-data-models", specifier = ">=0.4.0" },
+    { name = "structured-data-models-client", specifier = ">=2.0.0" },
     { name = "xgboost", specifier = ">=3.4.1" },
 ]
 
@@ -3628,6 +3630,37 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/3f/08/88b1ef0cb52d557887b3d4c840b6659000d912608f8c11948040d4e32969/structured_data_models-0.4.0.tar.gz", hash = "sha256:a4e3518f7ec3d82af7b7c8e9c0deea95188f4081ede5cdaf9c57f905d90f6c2f", size = 5143537, upload-time = "2026-12-16T17:27:06.167Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b2/f4/f6c2861444752b6cf19fcfd7778b27286331f473455c9bd2bc01f78e7ab5/structured_data_models-0.4.0-py3-none-any.whl", hash = "sha256:97f9422389a6dab2b26835a363d4f9630b05e7f599f07d40a08c0f9db017ef42", size = 552222, upload-time = "2026-12-16T17:27:04.286Z" },
+]
+
+[[package]]
+name = "structured-data-models-api"
+version = "2.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ae/7b/ad5a2877d1787810eb5bcc4f7cafc689e2ea467c9caa89e741c8fd138406/structured_data_models_api-2.0.0.tar.gz", hash = "sha256:4899838019eb01b95acfd11f5b098e424fc555c886fabff760c9ca662e42f5ea", size = 16486, upload-time = "2026-11-28T17:24:12.784Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a9/ae/3dc2077d55ad7bd9c56a48cdffa5b56516e4b4d92accdbf945c374330774/structured_data_models_api-2.0.0-py3-none-any.whl", hash = "sha256:741a5a827bc682038049d3581eab0093bd1f75cb24d4aeae229a0c31f9c1328a", size = 12842, upload-time = "2026-11-28T17:24:02.399Z" },
+]
+
+[[package]]
+name = "structured-data-models-client"
+version = "2.0.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+    { name = "pandas" },
+    { name = "pyarrow" },
+    { name = "pydantic" },
+    { name = "requests" },
+    { name = "structured-data-models-api" },
+    { name = "tzdata" },
+    { name = "urllib3" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7d/8b/de1a88f4cd1f01c225762c8155b14f2dc1ef2cd0ccaab7ec1b94341703b3/structured_data_models_client-2.0.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:7c144010a31cddd3e44afe4aec821bbbb3a63966a5b4203dc4f97f0ec7d78c30", size = 11059832, upload-time = "2026-11-28T17:25:44.696Z" },
+    { url = "https://files.pythonhosted.org/packages/46/d4/1261e97de91b708d117383eeb303a46cb8bad5218eeee2acd453adbc4cbf/structured_data_models_client-2.0.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:01dcc4a4adf3b04082c112d163af059ae19dec08cbe5b254bbb137f51b851ecc", size = 10381331, upload-time = "2026-11-28T17:26:10.343Z" },
+    { url = "https://files.pythonhosted.org/packages/86/df/5ae7ca227fccde09174112e0b3fb531d7b7f8c84d614036cb038bd49ed86/structured_data_models_client-2.0.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:c5028592028e0a5db3c7e0dc7804633ffcfbc7cc0f39014188c3c0f49a7d141c", size = 10851719, upload-time = "2026-11-28T17:26:36.352Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/b7/d7ac07c044038b15374bca91090af98349402e9eb2364f2214f75db0eb94/structured_data_models_client-2.0.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:ed1fd0639bed4cfc90f06fb78a4036afdfda4a4dc2ae1a278de99137bc0cf68d", size = 11415149, upload-time = "2026-11-28T17:26:52.663Z" },
+    { url = "https://files.pythonhosted.org/packages/11/55/da617747de21164a1938746e07f2ea17ae61dfbf4610965589a898b60c81/structured_data_models_client-2.0.0-cp310-abi3-win_amd64.whl", hash = "sha256:18bf0b1999d63d4ddf559ce27e7558bbdc42ac6e864b4dae2cf0cb50301878c3", size = 11537340, upload-time = "2026-11-28T17:27:23.804Z" },
 ]
 
 [[package]]
